@@ -22,9 +22,9 @@ Konfigurationsimport bricht ab.
 
 1. Datenbank sichern. Backups in eine leere Datenbank mit passendem Code und
    passender Konfiguration einspielen. Schreibende Prozesse gestoppt lassen.
-2. [DDBgo v11.1.0](https://github.com/mbuechner/ddbgo/tree/v11.1.0) samt
+2. [DDBgo v11.1.0](https://github.com/Deutsche-Digitale-Bibliothek/ddbgo/tree/v11.1.0) samt
    zugehörigen Abhängigkeiten verwenden. Die
-   [Migrationsanleitung dieses Releases](https://github.com/mbuechner/ddbgo/blob/v11.1.0/web/modules/custom/ddbgo_gin/STATUS-MIGRATION.md)
+   [Migrationsanleitung dieses Releases](https://github.com/Deutsche-Digitale-Bibliothek/ddbgo/blob/v11.1.0/web/modules/custom/ddbgo_gin/STATUS-MIGRATION.md)
    beschreibt die Übernahme der Werte, den Konfigurationsimport, die
    Neuindexierung und die abschließende Freigabe. Die drei Migrationsbefehle
    sind nur im alten Stand verfügbar.

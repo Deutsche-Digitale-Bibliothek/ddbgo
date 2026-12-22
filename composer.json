@@ -3,7 +3,7 @@
     "description": "DDBgo is a database of the German Digital Library that provides information on cultural and academic institutions, collections, aggregators, and contact persons. DDBgo is an internal administrative and operational tool used by the Service Center and the specialized units of the German Digital Library.",
     "type": "project",
     "license": "Apache-2.0",
-    "homepage": "https://github.com/mbuechner/ddbgo",
+    "homepage": "https://github.com/Deutsche-Digitale-Bibliothek/ddbgo",
     "support": {
         "docs": "https://www.drupal.org/docs/user_guide/en/index.html",
         "chat": "https://www.drupal.org/node/314178"

@@ -1,11 +1,8 @@
-![PHP Composer](https://github.com/mbuechner/ddbgo/workflows/PHP%20Composer/badge.svg) ![Docker](https://github.com/mbuechner/ddbgo/workflows/Docker/badge.svg)
+[![PHP Composer](https://github.com/Deutsche-Digitale-Bibliothek/ddbgo/actions/workflows/php.yml/badge.svg)](https://github.com/Deutsche-Digitale-Bibliothek/ddbgo/actions/workflows/php.yml)
+[![Docker](https://github.com/Deutsche-Digitale-Bibliothek/ddbgo/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/Deutsche-Digitale-Bibliothek/ddbgo/actions/workflows/docker-publish.yml)
 
 # DDBgo
 DDBgo ist eine Datenbank der [Deutsche Digitalen Bibliothek](https://www.deutsche-digitale-bibliothek.de/) auf Basis des Content Management Systems [Drupal](https://www.drupal.org/), die Informationen zu Kultur- und Wissenseinrichtungen, Beständen, Aggregatoren und AnsprechpartnerInnen bereithält. Es können alle relevanten Informationen, die die Entitäten betreffen, eingetragen und nachgesehen werden. Zusätzlich werden die Beziehungen der Entitäten zueinander dargestellt. DDBgo ist ein internes Verwaltungs- und Arbeitsinstrument der [Servicestelle und der Fachstellen der Deutschen Digitalen Bibliothek](https://pro.deutsche-digitale-bibliothek.de/).
-
-<p align="center">
-  <a href="images/DDBgo_Screenshot.png"><img src="https://raw.githubusercontent.com/mbuechner/ddbgo/master/images/DDBgo_Screenshot.png" width="512" title="DDBgo Screenshot"></a>
-</p>
 
 ## Drupal modules
 
@@ -143,23 +140,26 @@ on Drupal 11.5 in a single maintenance job with writes and cron paused.
 Apply database updates before importing configuration.
 
 ## Docker
-Yes, there's a docker container for DDBgo available at GitHub: https://github.com/mbuechner/ddbgo/pkgs/container/ddbgo%2Fddbgo
+
+Pull the latest release from the [GitHub Container Registry](https://github.com/Deutsche-Digitale-Bibliothek/ddbgo/pkgs/container/ddbgo).
+
+```sh
+docker pull ghcr.io/deutsche-digitale-bibliothek/ddbgo:tagged
 ```
-docker pull ghcr.io/mbuechner/ddbgo:tagged
-```
+
+Use a version tag such as `v11.1.1` to pin a release. The `latest` and `test`
+tags track the `master` and `test` branches, respectively.
 
 ## Helm / Kubernetes und OpenShift
 
-Das Helm-Chart für Kubernetes und OpenShift einschließlich Redis und MariaDB
-liegt als vollständig eigenständiges, auslagerbares Repository unter
-[`helm/`](helm/README.md). Es enthält Profile für DDBgo und DDBpro, die
-chartbezogenen GitHub Actions sowie die Release-Dokumentation. Der
-Drupal-Container und seine Version werden ausschließlich über Values gewählt
-und unabhängig vom Chart veröffentlicht.
+Das [Helm-Chart für Kubernetes und OpenShift](https://github.com/mbuechner/ddbdrupal/tree/main/charts/drupal)
+enthält die Profile [DDBgo](https://github.com/mbuechner/ddbdrupal/blob/main/charts/drupal/values-ddbgo.yaml)
+und [DDBgo Test](https://github.com/mbuechner/ddbdrupal/blob/main/charts/drupal/values-ddbgo-test.yaml).
+Über `drupal.image.repository` und `drupal.image.tag` lassen sich Image und Version auswählen.
 
 ## Container build
 1. Checkout GitHub repository:
-   `git clone https://github.com/mbuechner/ddbgo`
+   `git clone https://github.com/Deutsche-Digitale-Bibliothek/ddbgo.git`
 2. Go into folder:
   `cd ddbgo`
 3. Run
