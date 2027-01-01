@@ -1,5 +1,5 @@
 {
-    "_hash": "b02c1ab96a43d2724a52a2f4c326457b852fa6683b1ad13d78095c67d6f2f92a",
+    "_hash": "3a865f2b76aaf19f1ce2b907004087c8f02774c7036a2600348b268e1ef5964b",
     "patches": {
         "drupal/select2": [
             {
@@ -19,18 +19,6 @@
                 "description": "Fix Gin class conflict and empty menu links (3271757)",
                 "url": "patches/toolbar_menu-gin-compatibility.patch",
                 "sha256": "1335616b7ff9546d063d50574cfdfffe7367344012b468331438987e68a5ac1e",
-                "depth": 1,
-                "extra": {
-                    "provenance": "root"
-                }
-            }
-        ],
-        "drupal/toastify": [
-            {
-                "package": "drupal/toastify",
-                "description": "Restore constructible Toastify initializer",
-                "url": "patches/toastify-init-constructor.patch",
-                "sha256": "ff3b1b1bda225412214358ca1f3d98d6529e9840a9c9e1b74e7cfa9d7fda61f2",
                 "depth": 1,
                 "extra": {
                     "provenance": "root"
